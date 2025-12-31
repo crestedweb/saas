@@ -31,7 +31,7 @@ This template provides a modern, responsive landing page designed specifically f
 1. Clone the repository
 
 ```bash
-git clone https://github.com/DaveSimoes/saas-launchpad-landingpage.git
+
 ```
 
 2. Install dependencies
